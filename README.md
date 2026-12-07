@@ -8,8 +8,10 @@ A published build of the CrimeRadar app, so that the team can open it in a brows
 - The disaster simulator page: https://purvesha28.github.io/crimeradar-web/simulator.html
 
 This repository holds only the built site. The source, the docs and the credits are in
-[Trevorkaaya21/crimeradar](https://github.com/Trevorkaaya21/crimeradar), folder `frontend/` (pull request 11).
-This build is from commit `aab469c` of the branch `frontend-app`.
+[Trevorkaaya21/crimeradar](https://github.com/Trevorkaaya21/crimeradar), folder `frontend/`.
+This build is from commit `1c58e4f` of `main` (pull request 20: the From and To home, the dock, and car trips).
+
+The app opens on a demo sign-in page: tap **Use the demo account**, then **Sign in**.
 
 The app calls the CrimeRadar API at `https://crimeradar-0dvf.onrender.com`. The free host sleeps when idle, so the first visit can take about a minute.
 CrimeRadar is a decision aid, not a guarantee of safety, and not a replacement for 911 or official alerts.
